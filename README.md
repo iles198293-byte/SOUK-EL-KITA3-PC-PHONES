@@ -80,32 +80,32 @@ footer {
 
     <div class="card">
         <img src="https://via.placeholder.com/300">
-        <h2>هاتف سامسونج A50</h2>
-        <p class="price">25000 دج</p>
-        <p>الحالة: جيدة جدًا</p>
+        <h2></h2>
+        <p class="price"></p>
+        <p>ا</p>
         <p>📞 0550000000</p>
     </div>
 
     <div class="card">
         <img src="https://via.placeholder.com/300">
-        <h2>حاسوب مكتبي Gaming</h2>
-        <p class="price">120000 دج</p>
-        <p>RAM 16GB / GTX 1660</p>
-        <p>📞 0660000000</p>
+        <h2></h2>
+        <p class="price"></p>
+        <p></p>
+        <p></p>
     </div>
 
     <div class="card">
         <img src="https://via.placeholder.com/300">
-        <h2>شاشة 24 بوصة</h2>
-        <p class="price">18000 دج</p>
+        <h2></h2>
+        <p class="price"></p>
         <p>Full HD</p>
-        <p>📞 0770000000</p>
+        <p></p>
     </div>
 
 </div>
 
 <footer>
-    <p>© 2026 جميع الحقوق محفوظة</p>
+    <p>© </p>
 </footer>
 
 </body>
